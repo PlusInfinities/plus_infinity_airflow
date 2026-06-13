@@ -1,0 +1,9 @@
+# Add extra pip packages here, e.g.:
+# apache-airflow-providers-amazon
+# apache-airflow-providers-google
+# apache-airflow-providers-http
+anthropic
+pandas
+requests
+sqlalchemy
+psycopg2-binary
